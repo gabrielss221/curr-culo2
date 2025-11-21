@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel - Portfólio Profissional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F97316',
+                        secondary: '#FB923C',
+                        accent: '#FDBA74'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="rolagem-suave bg-gray-50 dark:bg-gray-900 transition-colors duration-300">
+
+
+    <header class="cabecalho-site">
+        <nav class="navegacao-principal">
+            <div class="container-navegacao">
+                <div class="envoltorio-navegacao">
+                  
+                    <div class="logo-site">Gabriel</div>
+                    
+                    <div class="menu-navegacao">
+                        <a href="#home" class="link-nav link-nav--ativo">Home</a>
+                        <a href="#sobre" class="link-nav">Sobre</a>
+                        <a href="#habilidades" class="link-nav">Habilidades</a>
+                        <a href="#experiencia" class="link-nav">Experiência</a>
+                        <a href="#projetos" class="link-nav">Projetos</a>
+                        <a href="#contato" class="link-nav">Contato</a>
+                        
+                        <button id="botaoAlternarTema" class="alternador-tema" aria-label="Alternar tema">
+                            <div class="alternador-tema__deslizador"></div>
+                            <i class="fas fa-sun alternador-tema__icone alternador-tema__icone--sol"></i>
+                            <i class="fas fa-moon alternador-tema__icone alternador-tema__icone--lua"></i>
+                        </button>
+                    </div>
+                    
+                    <button class="botao-menu-mobile">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        
+
+        <section id="home" class="secao-hero">
+            <div class="container-hero">
+                <div class="envoltorio-conteudo-hero">
+                    
+
+                    <div class="bloco-texto-hero">
+                        <p class="saudacao-hero">Opá, me chamo</p>
+                        <h1 class="nome-hero">Gabriel</h1>
+                        <div class="container-profissao-hero">
+                            <span class="profissao-hero efeito-digitacao">FullStack Developer • Web Design</span>
+                        </div>
+                        <p class="descricao-hero">
+                            Sempre sonhei em trabalhar com programação e quem diria estou aprendendo, e tentando me tornar melhor todo dias.
+                        </p>
+                        
+
+                        <div class="botoes-acao-hero">
+                            <a href="#contato" class="botao botao--primario">
+                                Fale Comigo <i class="fas fa-paper-plane"></i>
+                            </a>
+                            <a href="#projetos" class="botao botao--secundario">
+                                Ver Projetos
+                            </a>
+                        </div>
+                    </div>
+
+
+                    <div class="secao-imagem-hero">
+                        <div class="container-imagem-perfil">
+                            <div class="moldura-imagem-perfil">
+                                <div class="envoltorio-imagem-perfil">
+                                    <img src="Design sem nome (12).jpg" 
+                                         alt="Gisele - Foto de perfil" 
+                                         class="imagem-perfil">
+                                </div>
+                            </div>
+                            
+                            <div class="icone-flutuante icone-flutuante--superior-direito">
+                                <i class="fas fa-heart text-primary text-xl"></i>
+                            </div>
+                            <div class="icone-flutuante icone-flutuante--inferior-esquerdo">
+                                <i class="fas fa-graduation-cap text-primary text-xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao-sobre">
+            <div class="container-secao">
+                
+                <div class="cabecalho-secao">
+                    <h2 class="titulo-secao">Sobre Mim</h2>
+                    <div class="sublinhado-titulo-secao"></div>
+                </div>
+                
+                <div class="grade-conteudo-sobre">
+                    
+                    <div class="conteudo-texto-sobre">
+                        <h3 class="subtitulo-sobre">Uma jornada multidisciplinar</h3>
+                        <p class="paragrafo-sobre">
+                            Desenvolvedor web utilizando HTML, CSS, JavaScript e Vue. Trabalho na criação de sites, landing page e sistemas web, desde o Design até a programação do Back-End. Atualmente estou aprimorando minhas habilidades no desenvolvimento em Python.
+                        </p>
+                        <p class="paragrafo-sobre">
+                            Atualmente, estou focado em programar para as mais diversas pessoas e empreendedores, combinando minha experiência prática com o poder da inteligência artificial pretendo suprir as necessidades dos meus colaboradores com o maximo de eficiência.
+                        </p>
+                        
+                        <div class="grade-estatisticas-sobre">
+                            <div class="item-estatistica">
+                                <div class="numero-estatistica">2+</div>
+                                <div class="rotulo-estatistica">Anos de Experiência</div>
+                            </div>
+                            <div class="item-estatistica">
+                                <div class="numero-estatistica">2</div>
+                                <div class="rotulo-estatistica">Áreas de Atuação</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="grade-especialidades">
+                        <div class="cartao-especialidade cartao-elevar-hover">
+                            <i class="fas fa-desktop icone-cartao-especialidade"></i>
+                            <h4 class="titulo-cartao-especialidade">Programação</h4>
+                            <p class="descricao-cartao-especialidade">Cuidado humanizado e técnico especializado</p>
+                        </div>
+                        <div class="cartao-especialidade cartao-elevar-hover">
+                            <i class="fas fa-magic icone-cartao-especialidade"></i>
+                            <h4 class="titulo-cartao-especialidade">Design</h4>
+                            <p class="descricao-cartao-especialidade">Criatividade e engajamento</p>
+                        </div>
+                        <div class="cartao-especialidade cartao-elevar-hover">
+                            <i class="fas fa-user-graduate icone-cartao-especialidade"></i>
+                            <h4 class="titulo-cartao-especialidade">Comunicação</h4>
+                            <p class="descricao-cartao-especialidade">Empatia e Escuta ativa</p>
+                        </div>
+                        <div class="cartao-especialidade cartao-elevar-hover">
+                            <i class="fas fa-chalkboard-teacher icone-cartao-especialidade"></i>
+                            <h4 class="titulo-cartao-especialidade">Educação</h4>
+                            <p class="descricao-cartao-especialidade">Descrever de maneira simplis e didatica</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="secao-habilidades">
+            <div class="container-secao">
+                
+                <div class="cabecalho-secao">
+                    <h2 class="titulo-secao">Habilidades</h2>
+                    <div class="sublinhado-titulo-secao"></div>
+                </div>
+
+                <div class="grade-categorias-habilidades">
+                    
+                    <div class="cartao-categoria-habilidade cartao-elevar-hover">
+                        <h3 class="titulo-categoria-habilidade">
+                            <i class="fas fa-laptop-code icone-categoria-habilidade"></i>
+                            Técnicas
+                        </h3>
+                        <div class="lista-habilidades">
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">HTML</span>
+                                    <span class="porcentagem-habilidade">85%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">CSS</span>
+                                    <span class="porcentagem-habilidade">80%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">JavaScript</span>
+                                    <span class="porcentagem-habilidade">70%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Vue</span>
+                                    <span class="porcentagem-habilidade">75%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Design</span>
+                                    <span class="porcentagem-habilidade">90%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cartao-categoria-habilidade cartao-elevar-hover">
+                        <h3 class="titulo-categoria-habilidade">
+                            <i class="fas fa-user-md icone-categoria-habilidade"></i>
+                            Profissionais
+                        </h3>
+                        <div class="lista-habilidades">
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Resolução de Problemas</span>
+                                    <span class="porcentagem-habilidade">90%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Adaptabilidade</span>
+                                    <span class="porcentagem-habilidade">95%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Liderança</span>
+                                    <span class="porcentagem-habilidade">85%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Pensamento Crítico</span>
+                                    <span class="porcentagem-habilidade">90%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cartao-categoria-habilidade cartao-elevar-hover">
+                        <h3 class="titulo-categoria-habilidade">
+                            <i class="fas fa-heart icone-categoria-habilidade"></i>
+                            Pessoais
+                        </h3>
+                        <div class="lista-habilidades">
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Empatia</span>
+                                    <span class="porcentagem-habilidade">90%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Comunicação</span>
+                                    <span class="porcentagem-habilidade">90%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Criatividade</span>
+                                    <span class="porcentagem-habilidade">88%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="item-habilidade">
+                                <div class="cabecalho-item-habilidade">
+                                    <span class="nome-habilidade">Inteligência Emocional</span>
+                                    <span class="porcentagem-habilidade">85%</span>
+                                </div>
+                                <div class="barra-progresso-habilidade">
+                                    <div class="preenchimento-progresso-habilidade" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="secao-experiencia">
+            <div class="container-secao">
+                
+                <div class="cabecalho-secao">
+                    <h2 class="titulo-secao">Experiência</h2>
+                    <div class="sublinhado-titulo-secao"></div>
+                </div>
+
+                <div class="container-linha-tempo">
+
+                    <div class="linha-linha-tempo"></div>
+                    
+                    <div class="itens-linha-tempo">
+                        
+                        <div class="item-linha-tempo item-linha-tempo--esquerda">
+                            <div class="conteudo-linha-tempo cartao-elevar-hover">
+                                <h3 class="titulo-trabalho-linha-tempo">Auxiliar de Grafica</h3>
+                                <p class="empresa-periodo-linha-tempo">MP Design - Gráfica Rápida e Comunicação Visual • 2022 - 2024</p>
+                                <p class="descricao-trabalho-linha-tempo">Atuava nas áreas de design, produção de materiais impressos e digitais, auxiliando na criação de layouts para impressão, operação de máquinas e etc..</p>
+                            </div>
+                            <div class="marcador-linha-tempo"></div>
+                        </div>
+
+                        <div class="item-linha-tempo item-linha-tempo--direita">
+                            <div class="marcador-linha-tempo"></div>
+                            <div class="conteudo-linha-tempo cartao-elevar-hover">
+                                <h3 class="titulo-trabalho-linha-tempo">Estudante de Informática para Internet</h3>
+                                <p class="empresa-periodo-linha-tempo">E.E.E.I Paulo Camilo de Camargo • 2022 - 2024</p>
+                                <p class="descricao-trabalho-linha-tempo">desenvolver, gerenciar e manter websites, sistemas e aplicativos web, utilizando linguagens de programação, design de interfaces e bancos de dados.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projetos" class="secao-projetos">
+            <div class="container-secao">
+                
+                <div class="cabecalho-secao">
+                    <h2 class="titulo-secao">Projetos</h2>
+                    <div class="sublinhado-titulo-secao"></div>
+                </div>
+
+                <div class="grade-projetos">
+                    
+                    <div class="cartao-projeto cartao-elevar-hover">
+                        <div class="container-imagem-projeto">
+                            <i class="fas fa-graduation-cap icone-placeholder-projeto"></i>
+                        </div>
+                        <div class="conteudo-projeto">
+                            <h3 class="titulo-projeto">Santander 2024 - Backend com Java</h3>
+                            <p class="descricao-projeto">Curso online que combina técnicas de programação com especialistas na área.</p>
+                            <div class="rodape-projeto">
+                                <span class="status-projeto status-projeto--desenvolvimento">Em Desenvolvimento</span>
+                                <a href="https://web.dio.me/track/santander-2024-backend-com-java" class="link-projeto">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                
+
+                    <div class="cartao-projeto cartao-elevar-hover">
+                        <div class="container-imagem-projeto">
+                            <i class="fas fa-magic icone-placeholder-projeto"></i>
+                        </div>
+                        <div class="conteudo-projeto">
+                            <h3 class="titulo-projeto">Web Developer</h3>
+                            <p class="descricao-projeto">Profissão focada na criação de sites que busca apresentar o mundo digital a todos.</p>
+                            <div class="rodape-projeto">
+                                <span class="status-projeto status-projeto--andamento">Em Andamento</span>
+                                <a href="#" class="link-projeto">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contato" class="secao-contato">
+            <div class="container-secao">
+                
+
+                <div class="cabecalho-secao">
+                    <h2 class="titulo-secao">Entre em Contato</h2>
+                    <div class="sublinhado-titulo-secao"></div>
+                </div>
+
+                <div class="grade-conteudo-contato">
+                    
+
+                    <div class="secao-informacoes-contato">
+                        <h3 class="titulo-informacoes-contato">Vamos conversar!</h3>
+                        <p class="descricao-informacoes-contato">
+                            Estou sempre aberto para novas oportunidades, colaborações e conversas interessantes. 
+                            Entre em contato comigo através dos canais abaixo.
+                        </p>
+
+                        <div class="lista-metodos-contato">
+                            <div class="item-metodo-contato">
+                                <div class="icone-metodo-contato">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="conteudo-metodo-contato">
+                                    <h4 class="rotulo-metodo-contato">Email</h4>
+                                    <p class="valor-metodo-contato">gabrielss.loyal@gmail.com</p>
+                                </div>
+                            </div>
+
+                            <div class="item-metodo-contato">
+                                <div class="icone-metodo-contato">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="conteudo-metodo-contato">
+                                    <h4 class="rotulo-metodo-contato">Telefone</h4>
+                                    <p class="valor-metodo-contato">(19) 98133-9250</p>
+                                </div>
+                            </div>
+
+                            <div class="item-metodo-contato">
+                                <div class="icone-metodo-contato">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="conteudo-metodo-contato">
+                                    <h4 class="rotulo-metodo-contato">Localização</h4>
+                                    <p class="valor-metodo-contato">Hortolândia, SP</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="secao-redes-sociais">
+                            <h4 class="titulo-redes-sociais">Redes Sociais</h4>
+                            <div class="links-redes-sociais">
+                                <a href="https://www.linkedin.com/in/gabriel-soares-4a8b422a1" class="link-rede-social">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="link-rede-social">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="link-rede-social">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="secao-formulario-contato">
+                        <form class="formulario-contato" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="8ab20714-9b6b-46b4-9dcb-27f07b6d8ba8">
+    <input type="hidden" name="from_name" value="Formulário do Portfólio">
+    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+    
+    <div class="linha-formulario">
+        <div class="grupo-formulario">
+            <label class="rotulo-formulario">Nome</label>
+            <input type="text" name="name" class="entrada-formulario" required>
+        </div>
+        <div class="grupo-formulario">
+            <label class="rotulo-formulario">Email</label>
+            <input type="email" name="email" class="entrada-formulario" required>
+        </div>
+    </div>
+    <div class="grupo-formulario">
+        <label class="rotulo-formulario">Assunto</label>
+        <input type="text" name="subject" class="entrada-formulario" required>
+    </div>
+    <div class="grupo-formulario">
+        <label class="rotulo-formulario">Mensagem</label>
+        <textarea rows="5" name="message" class="area-texto-formulario" required></textarea>
+    </div>
+    <button type="submit" class="botao-enviar-formulario">
+        Enviar Mensagem
+    </button>
+ </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-site">
+        <div class="container-rodape">
+            <div class="conteudo-rodape">
+                <p class="direitos-autorais-rodape">© 2024 Gabriel. Todos os direitos reservados.</p>
+                <p class="slogan-rodape">Feito com ❤️ e muito energetico.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <button id="botaoVoltarAoTopo" class="botao-voltar-ao-topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
